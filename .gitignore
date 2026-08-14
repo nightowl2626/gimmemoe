@@ -1,0 +1,10 @@
+build/
+build-llama/
+.gradle/
+android/.gradle/
+android/app/build/
+android/local.properties
+*.apk
+*.gguf
+*.obj
+*.log

@@ -1,0 +1,4 @@
+total 30291056
+-rw-rw-rw- 1 shell ext_data_rw  4993133088 2026-08-14 19:32 Phi-mini-MoE-instruct-Q4_K_M.gguf
+-rw-rw-rw- 1 shell ext_data_rw  7437745472 2026-08-13 16:03 Qwen1.5-MoE-A2.7B-Chat-Q3_K_M.gguf
+-rw-rw-rw- 1 shell ext_data_rw 18556685824 2026-08-14 00:37 Qwen3-30B-A3B-Q4_K_M.gguf

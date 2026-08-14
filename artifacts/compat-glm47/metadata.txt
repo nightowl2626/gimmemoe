@@ -1,0 +1,33 @@
+Model compatibility artifact: GLM-4.7-Flash Q4_K
+Recorded: 2026-08-14
+
+Source repository:
+https://huggingface.co/ggml-org/GLM-4.7-Flash-GGUF
+
+Filename: GLM-4.7-Flash-Q4_K.gguf
+Bytes: 18244193920
+SHA-256: b6019edc5fbe37d3660d2e994d16c839a7855a6f03362c5dcf8142ba479cd0d
+
+GGUF metadata:
+general.architecture=deepseek2
+deepseek2.block_count=47
+deepseek2.expert_count=64
+deepseek2.expert_used_count=4
+deepseek2.expert_shared_count=1
+deepseek2.expert_feed_forward_length=1536
+
+Routed tensors proven:
+blk.N.ffn_down_exps.weight [1536,2048,64]
+blk.N.ffn_gate_exps.weight [2048,1536,64]
+blk.N.ffn_up_exps.weight [2048,1536,64]
+All use expert axis 2 and contiguous per-expert byte slices.
+
+Shared tensors remain dense/mmap-backed:
+blk.N.ffn_down_shexp.weight
+blk.N.ffn_gate_shexp.weight
+blk.N.ffn_up_shexp.weight
+
+Status:
+EXPERIMENTAL. Host adapter/layout coverage is implemented. The full 18.24 GB
+artifact was not downloaded to the development machine and no Android phone
+streaming gate has been run yet.

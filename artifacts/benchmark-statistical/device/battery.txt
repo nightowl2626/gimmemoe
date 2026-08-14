@@ -1,0 +1,120 @@
+Current Battery Service state:
+  AC powered: false
+  USB powered: true
+  Wireless powered: false
+  Dock powered: false
+  Max charging current: 0
+ Time when the latest updated value of the Max charging current was sent via battery changed broadcast: 0
+  Max charging voltage: 0
+  Charge counter: 4925000
+  status: 5
+  health: 2
+  present: true
+  level: 100
+  scale: 100
+  voltage: 4387
+ Time when the latest updated value of the voltage was sent via battery changed broadcast: 0
+ The last voltage value sent via the battery changed broadcast: 4388
+  temperature: 415
+  technology: Li-ion
+  Charging state: 0
+  Charging policy: 0
+  Capacity level: -1
+  batteryMiscEvent: 268500992
+  batteryCurrentEvent: 32
+  mSecPlugTypeSummary: 2
+  LED Charging: true
+  LED Low Battery: true
+  current now: -129687
+  charge counter: 4925000
+  Adaptive Fast Charging Settings: true
+  Super Fast Charging Settings: false
+FEATURE_WIRELESS_FAST_CHARGER_CONTROL: true
+  mWasUsedWirelessFastChargerPreviously: true
+  mWirelessFastChargingSettingsEnable: true
+LLB CAL: 20250716
+LLB MAN: 
+LLB CURRENT: YEAR2026M6D23
+LLB DIFF: 49
+SEC_FEATURE_BATTERY_FULL_CAPACITY: true
+  mFullCapacityEnable: false
+FEATURE_HICCUP_CONTROL: true
+FEATURE_SUPPORTED_DAILY_BOARD: false
+SEC_FEATURE_BATTERY_LIFE_EXTENDER: false
+SEC_FEATURE_USE_WIRELESS_POWER_SHARING: true
+ mProtectBatteryMode: 0
+ mProtectionThreshold: 80
+ mMaximumProtectionThreshold: 80
+ mLtcHighThreshold: 95
+ mLtcHighSocDuration: 10080
+ mLtcReleaseThreshold: 75
+[Not Battery Adaptive Protect Mode]
+  FEATURE_SAVE_BATTERY_CYCLE: true
+  FEATURE_FULL_BATTERY_CYCLE: true
+  battery IcAuthenticationResults: [true]
+  battery FirstUseDate: [20250930]
+  mSavedBatteryAsoc: [100]
+  mSavedBatteryUsage: [27436]
+  mSavedFullStatusDuration: [47943]
+
+[EventLogBuffer]
+08-13 09:59:51.550  android.intent.action.ACTION_POWER_DISCONNECTED
+08-13 12:05:53.750  android.intent.action.ACTION_POWER_CONNECTED
+08-13 12:44:36.466  android.intent.action.ACTION_POWER_DISCONNECTED
+08-13 19:18:00.276  android.intent.action.ACTION_POWER_CONNECTED
+08-13 19:59:31.604  android.intent.action.ACTION_POWER_DISCONNECTED
+08-13 19:59:54.384  android.intent.action.ACTION_POWER_CONNECTED
+08-13 19:59:54.538  android.intent.action.ACTION_POWER_DISCONNECTED
+08-13 19:59:54.664  android.intent.action.ACTION_POWER_CONNECTED
+08-13 20:56:22.765  android.intent.action.ACTION_POWER_DISCONNECTED
+08-13 21:13:40.533  android.intent.action.ACTION_POWER_CONNECTED
+08-13 21:32:44.106  android.intent.action.ACTION_POWER_DISCONNECTED
+08-13 22:12:32.257  android.intent.action.ACTION_POWER_CONNECTED
+08-14 09:25:52.444  android.intent.action.ACTION_POWER_DISCONNECTED
+08-14 10:16:47.128  android.intent.action.ACTION_POWER_CONNECTED
+08-14 13:36:20.242  android.intent.action.ACTION_POWER_DISCONNECTED
+08-14 16:24:06.005  android.intent.action.ACTION_POWER_CONNECTED
+08-14 19:55:13.806  android.intent.action.ACTION_POWER_DISCONNECTED
+08-14 19:55:35.684  android.intent.action.ACTION_POWER_CONNECTED
+08-14 19:56:11.111  android.intent.action.ACTION_POWER_DISCONNECTED
+08-14 20:31:14.858  android.intent.action.ACTION_POWER_CONNECTED
+
+[SleepChargingLogBuffer]
+
+[BattInfoLogBuffer]
+06-23 13:42:10.776  mBatteryType:1 ,mBatteryCount:1
+06-23 13:42:13.781  Final IcAuthenticationResults:[true]
+06-23 13:42:13.782  [SS][BattInfo]QrData efsValue:GH43-05242B+AA1Y415KS+07641KSN00 ,authValue:GH43-05242B+AA1Y415KS+07641KSN00    
+06-23 13:42:13.784  [SS][BattInfo]FirstUseDateData efsValue:20250930 ,authValue:20250930    
+06-23 13:42:13.785  [SS][BattInfo]AsocData efsValue:100 ,authValue:100    
+06-23 13:42:13.903  [SS][BattInfo]AsocData efsValue:100 ,authValue:100    
+06-23 13:42:13.904  [SS][BattInfo]DischargeLevelData efsValue:22726 ,authValue:22726    
+06-23 13:42:13.905  [SS][BattInfo]FullStatusUsageData efsValue:39249 ,authValue:39249    
+
+[BattActionChangedLogBuffer]
+08-14 20:44:07.300  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4409, temperature:347, online:19, charging_status:0, cycle_count:0, current_avg:492187, ps:false, hvc:true, current_event:0x8000, mcc:0, mcv:0, cc:4915150, present:true, scale:100, technology:Li-ion, protection:0
+08-14 20:50:39.439  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4408, temperature:351, online:19, charging_status:0, cycle_count:0, current_avg:303906, ps:false, hvc:true, current_event:0x4, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+08-14 20:50:43.092  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4408, temperature:352, online:19, charging_status:0, cycle_count:0, current_avg:292187, ps:false, hvc:true, current_event:0x0, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+08-14 20:51:23.701  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4363, temperature:356, online:19, charging_status:0, cycle_count:0, current_avg:75781, ps:false, hvc:true, current_event:0x8000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+08-14 20:53:05.246  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4407, temperature:368, online:19, charging_status:0, cycle_count:0, current_avg:282812, ps:false, hvc:true, current_event:0x8000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+08-14 20:55:47.696  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4403, temperature:382, online:19, charging_status:0, cycle_count:0, current_avg:120312, ps:false, hvc:true, current_event:0x8000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+08-14 20:57:48.242  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4395, temperature:395, online:19, charging_status:0, cycle_count:0, current_avg:-4687, ps:false, hvc:true, current_event:0x8000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+08-14 20:59:18.604  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4390, temperature:407, online:19, charging_status:0, cycle_count:0, current_avg:-97656, ps:false, hvc:true, current_event:0x8000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+08-14 21:07:21.032  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4391, temperature:395, online:19, charging_status:0, cycle_count:0, current_avg:781, ps:false, hvc:true, current_event:0x8000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+08-14 21:11:22.148  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4387, temperature:408, online:19, charging_status:0, cycle_count:0, current_avg:-1562, ps:false, hvc:true, current_event:0x8000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+08-14 21:17:23.995  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4387, temperature:396, online:19, charging_status:0, cycle_count:0, current_avg:1562, ps:false, hvc:true, current_event:0x8000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+08-14 21:23:56.054  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4388, temperature:384, online:19, charging_status:0, cycle_count:0, current_avg:-67187, ps:false, hvc:true, current_event:0x8000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+08-14 21:33:12.312  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4387, temperature:375, online:19, charging_status:0, cycle_count:0, current_avg:-471875, ps:false, hvc:true, current_event:0x4, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+08-14 21:33:28.835  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4385, temperature:381, online:19, charging_status:0, cycle_count:0, current_avg:-123437, ps:false, hvc:true, current_event:0x0, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+08-14 21:34:59.266  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4386, temperature:393, online:19, charging_status:0, cycle_count:0, current_avg:-4687, ps:false, hvc:true, current_event:0x0, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+08-14 21:35:29.390  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4310, temperature:392, online:19, charging_status:0, cycle_count:0, current_avg:-472656, ps:false, hvc:true, current_event:0x0, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+08-14 21:35:49.637  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4396, temperature:395, online:19, charging_status:0, cycle_count:0, current_avg:202343, ps:false, hvc:true, current_event:0x0, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+08-14 21:39:52.818  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4386, temperature:407, online:19, charging_status:0, cycle_count:0, current_avg:60156, ps:false, hvc:true, current_event:0x0, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+08-14 21:43:33.769  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4391, temperature:419, online:19, charging_status:0, cycle_count:0, current_avg:-7812, ps:false, hvc:true, current_event:0x0, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+08-14 21:45:04.164  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:1, voltage:4388, temperature:421, online:19, charging_status:0, cycle_count:0, current_avg:-89062, ps:false, hvc:true, current_event:0x20, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+
+mBatteryChangedConditionCounts:[544, 188, 2, 9487, 511, 1326, 4366, 0, 0, 671, 520, 0, 177, 0, 0, 453, 2034, 535, 0, 0, 0, 42]
+BatteryInfoBackUp
+  mSavedBatteryMaxTemp: 450
+  mSavedBatteryMaxCurrent: 8965625
+  mSavedBatteryBsoh: 100.00

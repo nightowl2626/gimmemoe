@@ -1,0 +1,17 @@
+Model family: gpt-oss-20b MXFP4
+Source repository: https://huggingface.co/ggml-org/gpt-oss-20b-GGUF
+Filename: gpt-oss-20b-MXFP4.gguf
+Bytes: 12109566560
+SHA-256: 27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901
+GGUF general.architecture: gpt-oss
+GGUF gpt-oss.expert_count: 32
+GGUF gpt-oss.expert_used_count: 4
+Routed weight tensors: blk.0 through blk.23, each:
+  ffn_gate_exps.weight: [2880, 2880, 32], MXFP4
+  ffn_up_exps.weight: [2880, 2880, 32], MXFP4
+  ffn_down_exps.weight: [2880, 2880, 32], MXFP4
+Expert axis: dimension 2; contiguous 17-byte MXFP4 blocks.
+Related tensors: per-expert gate/up/down bias tensors are separate and are not
+yet admitted to the physical streamer projection model.
+Adapter status: EXPERIMENTAL; physical correctness/phone validation blocked until
+the routed bias tensors are represented without loading them from the model mmap.

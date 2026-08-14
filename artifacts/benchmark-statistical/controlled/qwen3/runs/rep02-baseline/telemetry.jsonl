@@ -1,0 +1,37 @@
+@@ARM {"event":"arm_info","architecture":"arm64","neon":true,"dotprod":true,"i8mm":true,"sve":false,"sme":false,"raw_system_info":"CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | "}
+@@LOAD {"model":"/sdcard/Android/data/com.armmoe.demo/files/models/Qwen3-30B-A3B-Q4_K_M.gguf","size_bytes":18556685824,"mode":"BASELINE","expert_count":0,"token_expert_working_set_bytes":0,"experts_per_token":0,"model_load_ms":12304.9,"context_init_ms":21.0178}
+@@TOKEN {"index":1,"text":" The","tok_s":0.0909133}
+@@TOKEN_PERF {"index":1,"decode_ms":10997.7,"llama_decode_wall_ms":10997.7}
+@@TOKEN {"index":2,"text":" sky","tok_s":0.160263}
+@@TOKEN_PERF {"index":2,"decode_ms":1478.38,"llama_decode_wall_ms":1478.38}
+@@TOKEN {"index":3,"text":" appears","tok_s":0.22083}
+@@TOKEN_PERF {"index":3,"decode_ms":1105.33,"llama_decode_wall_ms":1105.33}
+@@TOKEN {"index":4,"text":" blue","tok_s":0.27071}
+@@TOKEN_PERF {"index":4,"decode_ms":1190.16,"llama_decode_wall_ms":1190.16}
+@@TOKEN {"index":5,"text":" because","tok_s":0.315879}
+@@TOKEN_PERF {"index":5,"decode_ms":1052.29,"llama_decode_wall_ms":1052.29}
+@@TOKEN {"index":6,"text":" molecules","tok_s":0.355467}
+@@TOKEN_PERF {"index":6,"decode_ms":1049.71,"llama_decode_wall_ms":1049.71}
+@@TOKEN {"index":7,"text":" in","tok_s":0.385876}
+@@TOKEN_PERF {"index":7,"decode_ms":1260.76,"llama_decode_wall_ms":1260.76}
+@@TOKEN {"index":8,"text":" the","tok_s":0.415216}
+@@TOKEN_PERF {"index":8,"decode_ms":1125.6,"llama_decode_wall_ms":1125.6}
+@@TOKEN {"index":9,"text":" Earth","tok_s":0.447116}
+@@TOKEN_PERF {"index":9,"decode_ms":861.298,"llama_decode_wall_ms":861.298}
+@@TOKEN {"index":10,"text":"'s","tok_s":0.470244}
+@@TOKEN_PERF {"index":10,"decode_ms":1135.96,"llama_decode_wall_ms":1135.96}
+@@TOKEN {"index":11,"text":" atmosphere","tok_s":0.49295}
+@@TOKEN_PERF {"index":11,"decode_ms":1048.65,"llama_decode_wall_ms":1048.65}
+@@TOKEN {"index":12,"text":" scatter","tok_s":0.533137}
+@@TOKEN_PERF {"index":12,"decode_ms":193.289,"llama_decode_wall_ms":193.289}
+@@TOKEN {"index":13,"text":" shorter","tok_s":0.570219}
+@@TOKEN_PERF {"index":13,"decode_ms":289.223,"llama_decode_wall_ms":289.223}
+@@TOKEN {"index":14,"text":" wavelengths","tok_s":0.5844}
+@@TOKEN_PERF {"index":14,"decode_ms":1157.27,"llama_decode_wall_ms":1157.27}
+@@TOKEN {"index":15,"text":" of","tok_s":0.604973}
+@@TOKEN_PERF {"index":15,"decode_ms":837.729,"llama_decode_wall_ms":837.729}
+@@TOKEN {"index":16,"text":" sunlight","tok_s":0.625192}
+@@TOKEN_PERF {"index":16,"decode_ms":797.323,"llama_decode_wall_ms":797.323}
+@@FINISH {"reason":"length","generated_tokens":16}
+@@RUN_PERF {"model_load_ms":12304.9,"context_init_ms":21.0178,"time_to_first_token_ms":10999.5,"prompt_eval_ms":10997.7,"decode_total_ms":14583,"decode_tok_s":1.0286,"mean_decode_ms_per_token":972.199,"per_token_ms":[10997.7,1478.38,1105.33,1190.16,1052.29,1049.71,1260.76,1125.6,861.298,1135.96,1048.65,193.289,289.223,1157.27,837.729,797.323]}
+@@MEM {"rss_mb":6496.5,"major_faults":51620,"minor_faults":1184405}

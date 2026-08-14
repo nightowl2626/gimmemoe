@@ -1,0 +1,16 @@
+Model family: Phi-mini-MoE-instruct
+Source repository: https://huggingface.co/smarttasks/Phi-mini-MoE-instruct-GGUF
+Filename: Phi-mini-MoE-instruct-Q4_K_M.gguf
+Bytes: 4993133088
+SHA-256: 0e81179712790f9b16e6ad4216acfb5af2a4711093b1176db62b86d5a1db868f
+GGUF general.architecture: phimoe
+GGUF phimoe.expert_count: 16
+GGUF phimoe.expert_used_count: 2
+Routed tensors: blk.0 through blk.31, each with these dimensions:
+  ffn_down_exps.weight: [960, 4096, 16]
+  ffn_gate_exps.weight: [4096, 960, 16]
+  ffn_up_exps.weight: [4096, 960, 16]
+Expert axis: dimension 2
+Layout: contiguous expert slices; each tensor total byte count divides evenly by 16.
+Adapter status: implemented, host-tested and phone-validated for the final
+hackathon scope.

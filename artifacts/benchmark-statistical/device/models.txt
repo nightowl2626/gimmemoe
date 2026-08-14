@@ -1,0 +1,3 @@
+Qwen1.5-MoE-A2.7B-Chat-Q3_K_M.gguf 7437745472
+Qwen3-30B-A3B-Q4_K_M.gguf 18556685824
+Phi-mini-MoE-instruct-Q4_K_M.gguf 4993133088

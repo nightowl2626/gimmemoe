@@ -1,0 +1,37 @@
+@@ARM {"event":"arm_info","architecture":"arm64","neon":true,"dotprod":true,"i8mm":true,"sve":false,"sme":false,"raw_system_info":"CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | "}
+@@LOAD {"model":"/sdcard/Android/data/com.armmoe.demo/files/models/Phi-mini-MoE-instruct-Q4_K_M.gguf","size_bytes":4993133088,"mode":"BASELINE","expert_count":0,"token_expert_working_set_bytes":0,"experts_per_token":0,"model_load_ms":862.545,"context_init_ms":11.1142}
+@@TOKEN {"index":1,"text":" The","tok_s":3.68203}
+@@TOKEN_PERF {"index":1,"decode_ms":271.478,"llama_decode_wall_ms":271.478}
+@@TOKEN {"index":2,"text":" sky","tok_s":6.41543}
+@@TOKEN_PERF {"index":2,"decode_ms":39.9647,"llama_decode_wall_ms":39.9647}
+@@TOKEN {"index":3,"text":" is","tok_s":8.62542}
+@@TOKEN_PERF {"index":3,"decode_ms":35.8059,"llama_decode_wall_ms":35.8059}
+@@TOKEN {"index":4,"text":" blue","tok_s":10.316}
+@@TOKEN_PERF {"index":4,"decode_ms":39.653,"llama_decode_wall_ms":39.653}
+@@TOKEN {"index":5,"text":" because","tok_s":11.6623}
+@@TOKEN_PERF {"index":5,"decode_ms":40.7041,"llama_decode_wall_ms":40.7041}
+@@TOKEN {"index":6,"text":" of","tok_s":12.9267}
+@@TOKEN_PERF {"index":6,"decode_ms":35.1685,"llama_decode_wall_ms":35.1685}
+@@TOKEN {"index":7,"text":" Ray","tok_s":13.8868}
+@@TOKEN_PERF {"index":7,"decode_ms":39.6444,"llama_decode_wall_ms":39.6444}
+@@TOKEN {"index":8,"text":"le","tok_s":14.8127}
+@@TOKEN_PERF {"index":8,"decode_ms":35.7402,"llama_decode_wall_ms":35.7402}
+@@TOKEN {"index":9,"text":"igh","tok_s":15.5195}
+@@TOKEN_PERF {"index":9,"decode_ms":39.5603,"llama_decode_wall_ms":39.5603}
+@@TOKEN {"index":10,"text":" scatter","tok_s":16.0969}
+@@TOKEN_PERF {"index":10,"decode_ms":41.0737,"llama_decode_wall_ms":41.0737}
+@@TOKEN {"index":11,"text":"ing","tok_s":16.7508}
+@@TOKEN_PERF {"index":11,"decode_ms":35.1939,"llama_decode_wall_ms":35.1939}
+@@TOKEN {"index":12,"text":",","tok_s":17.1594}
+@@TOKEN_PERF {"index":12,"decode_ms":42.3633,"llama_decode_wall_ms":42.3633}
+@@TOKEN {"index":13,"text":" which","tok_s":17.6838}
+@@TOKEN_PERF {"index":13,"decode_ms":35.551,"llama_decode_wall_ms":35.551}
+@@TOKEN {"index":14,"text":" causes","tok_s":18.0831}
+@@TOKEN_PERF {"index":14,"decode_ms":38.8275,"llama_decode_wall_ms":38.8275}
+@@TOKEN {"index":15,"text":" shorter","tok_s":18.5088}
+@@TOKEN_PERF {"index":15,"decode_ms":36.1594,"llama_decode_wall_ms":36.1594}
+@@TOKEN {"index":16,"text":" blue","tok_s":18.8082}
+@@TOKEN_PERF {"index":16,"decode_ms":40.1814,"llama_decode_wall_ms":40.1814}
+@@FINISH {"reason":"length","generated_tokens":16}
+@@RUN_PERF {"model_load_ms":862.545,"context_init_ms":11.1142,"time_to_first_token_ms":271.59,"prompt_eval_ms":271.478,"decode_total_ms":575.591,"decode_tok_s":26.0602,"mean_decode_ms_per_token":38.3728,"per_token_ms":[271.478,39.9647,35.8059,39.653,40.7041,35.1685,39.6444,35.7402,39.5603,41.0737,35.1939,42.3633,35.551,38.8275,36.1594,40.1814]}
+@@MEM {"rss_mb":4810.11,"major_faults":2,"minor_faults":167343}

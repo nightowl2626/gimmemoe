@@ -1,0 +1,14 @@
+Model family: Gemma 4 26B-A4B instruction-tuned Q4_0
+Source repository: https://huggingface.co/google/gemma-4-26B-A4B-it-qat-q4_0-gguf
+Filename: gemma-4-26B_q4_0-it.gguf
+Bytes: 14439363584
+SHA-256: 3eca3b8f6d7baf218a7dd6bba5fb59a56ee25fe2d567b6f5f589b4f697eca51d
+GGUF general.architecture: gemma4
+GGUF gemma4.expert_count: 128
+GGUF gemma4.expert_used_count: 8
+Routed tensors: blk.0 through blk.29, fused weights:
+  ffn_gate_up_exps.weight: [2816, 1408, 128]
+  ffn_down_exps.weight: [704, 2816, 128]
+Expert axis: dimension 2
+Layout: contiguous Q4_0 expert slices; separate small scale tensors remain model-owned.
+Adapter status: implemented and host-tested; model download and phone validation pending.
